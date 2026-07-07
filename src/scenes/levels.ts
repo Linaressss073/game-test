@@ -1,5 +1,6 @@
 import type { KAPLAYCtx } from "kaplay"
 import { loadLevel1 } from "./level1"
+import { loadLevel2 } from "./level2"
 
 interface LevelEntry {
   name: string
@@ -9,7 +10,8 @@ interface LevelEntry {
 
 const levels: LevelEntry[] = [
   { name: "level1", load: loadLevel1, enabled: true },
-  // { name: "level2", load: loadLevel2, enabled: false },
+  { name: "level2", load: loadLevel2, enabled: false },
+  //{ name: "level3", load: loadLevel3, enabled: true },
 ]
 
 export function registerLevels(k: KAPLAYCtx) {
